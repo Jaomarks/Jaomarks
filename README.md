@@ -11,7 +11,7 @@ Base em Brasília · React · Node.js · PostgreSQL · Claude & MCP
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Claude / MCP](https://img.shields.io/badge/Claude%20%26%20MCP-18181B?style=for-the-badge&logo=anthropic&logoColor=white)](https://modelcontextprotocol.io/)
 
-[🌐 Portfólio](https://jaomarks.vercel.app/) · [💼 LinkedIn](https://www.linkedin.com/in/jaomaksbsb/) · [📸 Instagram](https://www.instagram.com/jaomarks.dev/)
+[🌐 Portfólio](https://jaomarks.vercel.app/) · [💼 LinkedIn](https://www.linkedin.com/in/jaomaksbsb/) · [📸 Instagram](https://www.instagram.com/jaomarks.mov/)
 
 </div>
 
